@@ -10,7 +10,7 @@ export default function Login() {
   const login = async (e: any) => {
     e.preventDefault();
     try {
-      const response = await fetch("https://pastey.paas.juke.fr/auth/login", {
+      const response = await fetch("https://shortey.paas.juke.fr/auth/login", {
         method: "POST",
         headers: {
           Accept: "application/json",
@@ -22,10 +22,11 @@ export default function Login() {
         }),
       });
 
-      if (response.status !== 200) return setRes(await response.text());
+      if (![200, 201].includes(response.status)) return setRes(await response.text());
 
       const { access_token } = await response.json();
       localStorage.setItem("access_token", access_token);
+      console.log(access_token)
       if (access_token) return location.assign("/");
     } catch (err: any) {
       setRes(err.message);

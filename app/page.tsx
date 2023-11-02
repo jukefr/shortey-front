@@ -4,16 +4,13 @@ import { useInput, useTextArea } from "../input";
 import { useState } from "react";
 
 export default function Home() {
-  const [title, Title] = useInput("text");
-  const [description, Description] = useInput("text");
-  const [language, Language] = useInput("text");
-  const [content, Content] = useTextArea();
+  const [url, Url] = useInput("url");
   const [res, setRes] = useState("");
 
   const create = async (e: any) => {
     e.preventDefault();
     try {
-      const response = await fetch("https://pastey.paas.juke.fr/pastes", {
+      const response = await fetch("https://shortey.paas.juke.fr/link", {
         method: "POST",
         headers: {
           Accept: "application/json",
@@ -21,17 +18,14 @@ export default function Home() {
           Authorization: `Bearer ${localStorage.getItem("access_token")}`,
         },
         body: JSON.stringify({
-          title,
-          description,
-          language,
-          content,
+          url,
         }),
       });
 
       if (response.status !== 201) return setRes(await response.text());
 
-      const { id } = await response.json();
-      if (id) return location.assign(`/paste/${id}`);
+      const { short } = await response.json();
+      if (short) return location.assign(`/link/${short}`);
       return setRes(await response.text());
     } catch (err: any) {
       setRes(err.message);
@@ -45,27 +39,9 @@ export default function Home() {
           <form className="bg-white dark:bg-gray-900 shadow-md rounded px-8 pt-6 pb-8 mb-4 mt-4">
             <div className="mb-4">
               <label className="block text-gray-700 dark:text-white text-sm font-bold mb-2">
-                Title
+                Url
               </label>
-              {Title}
-            </div>
-            <div className="mb-4">
-              <label className="block text-gray-700 dark:text-white text-sm font-bold mb-2">
-                Description
-              </label>
-              {Description}
-            </div>
-            <div className="mb-4">
-              <label className="block text-gray-700 dark:text-white text-sm font-bold mb-2">
-                Language
-              </label>
-              {Language}
-            </div>
-            <div className="mb-6">
-              <label className="block text-gray-700 dark:text-white text-sm font-bold mb-2">
-                Content
-              </label>
-              {Content}
+              {Url}
             </div>
             <div className="flex items-center justify-between">
               <button

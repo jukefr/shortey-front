@@ -1,18 +1,18 @@
-# [pastey-front](https://codeberg.org/juke/pastey-front)
-next.js frontend for pastey service
+# [shortey-front](https://codeberg.org/juke/shortey-front)
+
 
 ### Usage
 
-A deployed version is on https://pastey-front.paas.juke.fr
+A deployed version is on https://shortey-front.paas.juke.fr
 
-The backend is here https://codeberg.org/juke/pastey
+The backend is here https://codeberg.org/juke/shortey
 
 ## Development
 
 To clone the repository locally:
 
 ```bash
-$ git clone https://codeberg.org/juke/pastey-front.git
+$ git clone https://codeberg.org/juke/shortey-front.git
 ```
 
 ## Contributing
@@ -20,7 +20,7 @@ $ git clone https://codeberg.org/juke/pastey-front.git
 Feel free to contact via the email bellow with a patch or anything.
 
 ### Issues
-Open new issues by mailing [issues+pastey-front@juke.fr](mailto:issues+pastey-front@juke.fr)
+Open new issues by mailing [issues+shortey-front@juke.fr](mailto:issues+shortey-front@juke.fr)
 
 ---
 beep boop

@@ -10,7 +10,7 @@ export default function Signup() {
   const signup = async (e: any) => {
     e.preventDefault();
     try {
-      const response = await fetch("https://pastey.paas.juke.fr/auth/signup", {
+      const response = await fetch("https://shortey.paas.juke.fr/auth/signup", {
         method: "POST",
         headers: {
           Accept: "application/json",

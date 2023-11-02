@@ -6,8 +6,8 @@ import Link from "next/link";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "pastey-front",
-  description: "frontend for pastey service",
+  title: "shortey-front",
+  description: "frontend for shortey service",
 };
 
 export default function RootLayout({
