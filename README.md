@@ -1,5 +1,6 @@
-# [shortey-front](https://github.com/jukefr/shortey-front)
-Next.js frontend for the shortey link shortener.
+# shortey-front
+
+Next.js and Tailwind CSS frontend for the [shortey](https://github.com/jukefr/shortey) URL shortener.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -7,28 +8,19 @@ Next.js frontend for the shortey link shortener.
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](https://github.com/jukefr/shortey-front/blob/main/LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
 
+## Run locally
 
-### Usage
-
-A deployed version is on https://shortey-front.paas.juke.fr
-
-The backend is here https://codeberg.org/juke/shortey
-
-## Development
-
-To clone the repository locally:
+Requires Node.js and a running instance of [shortey](https://github.com/jukefr/shortey).
 
 ```bash
-$ git clone https://codeberg.org/juke/shortey-front.git
+git clone https://github.com/jukefr/shortey-front.git
+cd shortey-front
+npm install
+npm run dev
 ```
 
-## Contributing
+Build and run for production with `npm run build` and `npm run start`, or build the included `Dockerfile`.
 
-Feel free to contact via the email bellow with a patch or anything.
+## License
 
-### Issues
-Open new issues by mailing [issues+shortey-front@juke.fr](mailto:issues+shortey-front@juke.fr)
-
----
-beep boop
-
+AGPL-3.0-or-later. See [LICENSE](./LICENSE).
